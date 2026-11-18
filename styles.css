@@ -111,6 +111,14 @@ section[id], main[id] { scroll-margin-top: 20px; }
 .paper-links { gap: 3px 12px; }
 .paper-links a { font-weight: 550; text-decoration-color: #b5c8df; }
 .paper-links a:hover { text-decoration-color: currentColor; }
+.repo-stars {
+  display: inline-block;
+  margin-inline-start: 0.2rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
 
 .news-list { padding-top: 7px; }
 .news-list li {
