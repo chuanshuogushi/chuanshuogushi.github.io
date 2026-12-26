@@ -65,21 +65,11 @@ section[id], main[id] { scroll-margin-top: 24px; }
   padding-block: 42px;
 }
 .bio h1 {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 4px 17px;
   margin-bottom: 17px;
   font-size: clamp(2.25rem, 4.7vw, 3.4rem);
   font-weight: 680;
   letter-spacing: -0.035em;
   line-height: 1.12;
-}
-.bio h1 span {
-  color: var(--muted);
-  font-size: 0.43em;
-  font-weight: 500;
-  letter-spacing: 0.08em;
 }
 .bio p { max-width: 38rem; font-size: 1.05rem; }
 .bio p + p { margin-top: 6px; text-wrap: balance; }
@@ -269,12 +259,9 @@ section[id], main[id] { scroll-margin-top: 24px; }
   .bio { display: contents; }
   .bio h1 {
     grid-area: 1 / 1;
-    flex-direction: column;
-    gap: 6px;
     margin-bottom: 0;
     font-size: clamp(1.75rem, 8.6vw, 2.5rem);
   }
-  .bio h1 span { font-size: 0.5em; }
   .arm { grid-area: 1 / 2; }
   .bio p, .profile-links { grid-column: 1 / -1; }
   .bio p:first-of-type { margin-top: 10px; }
