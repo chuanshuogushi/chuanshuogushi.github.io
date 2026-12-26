@@ -6,40 +6,83 @@
     <title>Boyuan Wang</title>
     <meta name="description" content="Boyuan Wang is a PhD candidate at CASIA working on embodied AI, video generation, and world models." />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/cube.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=2" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="site-nav wrap" aria-label="Main navigation">
-      <a href="#publications">Publications</a>
-      <a href="#news">News</a>
-      <a href="#education">Education</a>
-    </nav>
+    <div class="masthead">
+      <nav class="site-nav wrap" aria-label="Main navigation">
+        <a class="home-link" href="#top" aria-label="Boyuan Wang, home">
+          <img src="assets/cube.svg" width="32" height="32" alt="" />
+        </a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#service">Service</a>
+      </nav>
+    </div>
 
-    <main id="main" class="wrap">
+    <main id="main">
       <header class="intro">
-        <h1>Boyuan Wang <span lang="zh-CN">王泊远</span></h1>
-        <p>I am a PhD candidate at the Institute of Automation, Chinese Academy of Sciences (CASIA), and the University of Chinese Academy of Sciences (UCAS).</p>
-        <p>My research spans embodied AI, video generation, and world models.</p>
-        <p>I am currently looking for job opportunities in these areas.</p>
-        <div class="profile-links" role="group" aria-label="Research profiles and email">
-          <a href="https://scholar.google.com/citations?user=Wp7sUlIAAAAJ&amp;hl=en">Google Scholar</a>
-          <a href="https://github.com/chuanshuogushi">GitHub</a>
-          <a href="mailto:wangboyuan22@mails.ucas.ac.cn">Email</a>
+        <div class="wrap intro-inner">
+          <div class="bio">
+            <h1>Boyuan Wang <span lang="zh-CN">王泊远</span></h1>
+            <p>I am a PhD candidate at the Institute of Automation, Chinese Academy of Sciences (CASIA), and the University of Chinese Academy of Sciences (UCAS).</p>
+            <p>My research spans <strong>embodied AI</strong>, <strong>video generation</strong>, and <strong>world models</strong>.</p>
+            <p class="availability">I am currently looking for job opportunities in these areas.</p>
+            <div class="profile-links" role="group" aria-label="Research profiles and email">
+              <a href="https://scholar.google.com/citations?user=Wp7sUlIAAAAJ&amp;hl=en">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m2 9 10-5 10 5-10 5zM6 11v5c2.8 3.5 9.2 3.5 12 0v-5m4-2v7" />
+                </svg>
+                Google Scholar
+              </a>
+              <a href="https://github.com/chuanshuogushi">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17 4.5 18 4.9 18 4.9c.6 1.7.2 2.9.1 3.2.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .5Z" />
+                </svg>
+                GitHub
+              </a>
+              <a href="mailto:wangboyuan22@mails.ucas.ac.cn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+                  <path d="m3 6 9 7 9-7" />
+                </svg>
+                Email
+              </a>
+            </div>
+          </div>
+          <img class="arm" src="assets/robot-arm.webp" width="1080" height="810" alt="" fetchpriority="high" />
         </div>
       </header>
 
-      <section class="section" id="publications" aria-labelledby="publications-title">
+      <section class="wrap section" id="news" aria-labelledby="news-title">
+        <div class="section-heading"><h2 id="news-title">News</h2></div>
+        <ul class="news-list">
+          <li><span class="latest">Latest</span><p><a href="https://open-gigaai.github.io/Zero2Skill/">Zero2Skill</a> was selected for an <strong>oral presentation at AAAI</strong>, and <a href="https://emma-gigaai.github.io/">EMMA</a> was accepted to <strong>CoRL 2026</strong>.</p></li>
+          <li><time datetime="2026-07">Jul 2026</time><p>Released <a href="https://open-gigaai.github.io/Zero2Skill/">Zero2Skill</a> and the <a href="https://open-gigaai.github.io/giga-world-1/">GigaWorld-1</a> technical report.</p></li>
+          <li><time datetime="2026-06">Jun 2026</time><p><a href="https://chuanshuogushi.github.io/ReconPhys/">ReconPhys</a> and <a href="https://gigaai-research.github.io/VLA-R1/">VLA-R1</a> were accepted to ECCV 2026.</p></li>
+          <li><time datetime="2026-03">Mar 2026</time><p>Released the <a href="https://gigaai-research.github.io/GigaWorld-Policy/">GigaWorld-Policy</a> technical report.</p></li>
+          <li><time datetime="2026-02">Feb 2026</time><p><a href="https://swiftvla.github.io/">SwiftVLA</a> was accepted to CVPR 2026.</p></li>
+          <li><time datetime="2025-11">Nov 2025</time><p>Released technical reports for <a href="https://giga-world-0.github.io/">GigaWorld-0</a> and <a href="https://gigabrain0.github.io/">GigaBrain-0</a>.</p></li>
+        </ul>
+      </section>
+
+      <section class="wrap section" id="publications" aria-labelledby="publications-title">
         <div class="section-heading">
           <h2 id="publications-title">Publications</h2>
           <p class="section-note">* Equal contribution</p>
         </div>
         <ol class="publication-list" role="list">
           <li class="publication">
-            <h3>Zero2Skill: Bootstrapping Robot Skills through Autonomous Data Collection, Training, and Deployment</h3>
-            <p class="authors"><strong>B. Wang*</strong>, Z. Zhang*, Z. Yang*, P. Gu, S. Wang, X. Wang, X. Ze, Y. Chang, G. Zhao, J. Shao, G. Huang, H. Liu, Y. Zhang, W. Xue, C. Guan, C. Pu, Y. Guo, X. Wang, Z. Zhu</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2026-07">Jul 2026</time> · AAAI (Oral)</p>
+            <div class="publication-meta">
+              <time datetime="2026-07">Jul 2026</time>
+              <span>AAAI (Oral)</span>
+            </div>
+            <div class="publication-body">
+              <h3>Zero2Skill: Bootstrapping Robot Skills through Autonomous Data Collection, Training, and Deployment</h3>
+              <p class="authors"><strong>B. Wang*</strong>, Z. Zhang*, Z. Yang*, P. Gu, S. Wang, X. Wang, X. Ze, Y. Chang, G. Zhao, J. Shao, G. Huang, H. Liu, Y. Zhang, W. Xue, C. Guan, C. Pu, Y. Guo, X. Wang, Z. Zhu</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2607.14047" aria-label="Zero2Skill paper">Paper</a>
                 <a href="https://open-gigaai.github.io/Zero2Skill/" aria-label="Zero2Skill project">Project</a>
@@ -48,10 +91,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>GigaWorld-1: A Roadmap to World Models for Robot Policy Evaluation</h3>
-            <p class="authors">Giga Team</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2026-07">Jul 2026</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2026-07">Jul 2026</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>GigaWorld-1: A Roadmap to World Models for Robot Policy Evaluation</h3>
+              <p class="authors">Giga Team</p>
               <div class="paper-links">
                 <a href="https://github.com/open-gigaai/giga-world-1/blob/main/assets/GigaWorld-1.pdf" aria-label="GigaWorld-1 paper">Paper</a>
                 <a href="https://open-gigaai.github.io/giga-world-1" aria-label="GigaWorld-1 project">Project</a>
@@ -60,10 +106,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>ReconPhys: Reconstruct Appearance and Physical Attributes from Single Video</h3>
-            <p class="authors"><strong>B. Wang</strong>, X. Wang, Y. Li, Z. Zhu, Y. Chang, A. Ye, G. Zhao, C. Ni, G. Huang, Y. Ren, Y. Duan, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2026-04">Apr 2026</time> · ECCV 2026</p>
+            <div class="publication-meta">
+              <time datetime="2026-04">Apr 2026</time>
+              <span>ECCV 2026</span>
+            </div>
+            <div class="publication-body">
+              <h3>ReconPhys: Reconstruct Appearance and Physical Attributes from Single Video</h3>
+              <p class="authors"><strong>B. Wang</strong>, X. Wang, Y. Li, Z. Zhu, Y. Chang, A. Ye, G. Zhao, C. Ni, G. Huang, Y. Ren, Y. Duan, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2604.07882" aria-label="ReconPhys paper">Paper</a>
                 <a href="https://chuanshuogushi.github.io/ReconPhys" aria-label="ReconPhys project">Project</a>
@@ -72,10 +121,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>GigaWorld-Policy: An Efficient Action-Centered World–Action Model</h3>
-            <p class="authors">Giga Team</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2026-03">Mar 2026</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2026-03">Mar 2026</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>GigaWorld-Policy: An Efficient Action-Centered World–Action Model</h3>
+              <p class="authors">Giga Team</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2603.17240" aria-label="GigaWorld-Policy paper">Paper</a>
                 <a href="https://gigaai-research.github.io/GigaWorld-Policy/" aria-label="GigaWorld-Policy project">Project</a>
@@ -84,10 +136,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>GigaBrain-0.5M*: a VLA That Learns From World Model-Based Reinforcement Learning</h3>
-            <p class="authors">Giga Team</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2026-02">Feb 2026</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2026-02">Feb 2026</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>GigaBrain-0.5M*: a VLA That Learns From World Model-Based Reinforcement Learning</h3>
+              <p class="authors">Giga Team</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2602.12099" aria-label="GigaBrain-0.5M* paper">Paper</a>
                 <a href="https://gigabrain05m.github.io/" aria-label="GigaBrain-0.5M* project">Project</a>
@@ -95,10 +150,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead</h3>
-            <p class="authors">C. Ni*, C. Chen*, X. Wang*, Z. Zhu*, W. Zheng, <strong>B. Wang</strong>, T. Chen, G. Zhao, H. Li, Z. Dong, Q. Zhang, Y. Ye, Y. Wang, G. Huang, W. Mei</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-12">Dec 2025</time> · CVPR 2026</p>
+            <div class="publication-meta">
+              <time datetime="2025-12">Dec 2025</time>
+              <span>CVPR 2026</span>
+            </div>
+            <div class="publication-body">
+              <h3>SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead</h3>
+              <p class="authors">C. Ni*, C. Chen*, X. Wang*, Z. Zhu*, W. Zheng, <strong>B. Wang</strong>, T. Chen, G. Zhao, H. Li, Z. Dong, Q. Zhang, Y. Ye, Y. Wang, G. Huang, W. Mei</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2512.00903" aria-label="SwiftVLA paper">Paper</a>
                 <a href="https://swiftvla.github.io" aria-label="SwiftVLA project">Project</a>
@@ -106,10 +164,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>GigaWorld-0: World Models as Data Engine to Empower Embodied AI</h3>
-            <p class="authors">Giga Team</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-11">Nov 2025</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2025-11">Nov 2025</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>GigaWorld-0: World Models as Data Engine to Empower Embodied AI</h3>
+              <p class="authors">Giga Team</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2511.19861" aria-label="GigaWorld-0 paper">Paper</a>
                 <a href="https://giga-world-0.github.io/" aria-label="GigaWorld-0 project">Project</a>
@@ -118,10 +179,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>GigaBrain-0: A world model-powered vision-language-action model</h3>
-            <p class="authors">Giga Team</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-10">Oct 2025</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2025-10">Oct 2025</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>GigaBrain-0: A world model-powered vision-language-action model</h3>
+              <p class="authors">Giga Team</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2510.19430" aria-label="GigaBrain-0 paper">Paper</a>
                 <a href="https://gigabrain0.github.io" aria-label="GigaBrain-0 project">Project</a>
@@ -130,10 +194,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>VLA-R1: Enhancing Reasoning in Vision-Language-Action Models</h3>
-            <p class="authors">A. Ye*, Z. Zhang*, <strong>B. Wang</strong>, X. Wang, D. Zhang, Z. Zhu</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-10">Oct 2025</time> · ECCV 2026</p>
+            <div class="publication-meta">
+              <time datetime="2025-10">Oct 2025</time>
+              <span>ECCV 2026</span>
+            </div>
+            <div class="publication-body">
+              <h3>VLA-R1: Enhancing Reasoning in Vision-Language-Action Models</h3>
+              <p class="authors">A. Ye*, Z. Zhang*, <strong>B. Wang</strong>, X. Wang, D. Zhang, Z. Zhu</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2510.01623" aria-label="VLA-R1 paper">Paper</a>
                 <a href="https://gigaai-research.github.io/VLA-R1" aria-label="VLA-R1 project">Project</a>
@@ -142,10 +209,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>EMMA: Generalizing Real-World Robot Manipulation via Generative Visual Transfer</h3>
-            <p class="authors">Z. Dong*, X. Wang*, Z. Zhu*, Y. Wang, Y. Wang, Y. Zhou, <strong>B. Wang</strong>, C. Ni, R. Ouyang, W. Qin, X. Chen, Y. Ye, G. Huang, Z. Lu, Y. Yang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-09">Sep 2025</time> · CoRL 2026</p>
+            <div class="publication-meta">
+              <time datetime="2025-09">Sep 2025</time>
+              <span>CoRL 2026</span>
+            </div>
+            <div class="publication-body">
+              <h3>EMMA: Generalizing Real-World Robot Manipulation via Generative Visual Transfer</h3>
+              <p class="authors">Z. Dong*, X. Wang*, Z. Zhu*, Y. Wang, Y. Wang, Y. Zhou, <strong>B. Wang</strong>, C. Ni, R. Ouyang, W. Qin, X. Chen, Y. Ye, G. Huang, Z. Lu, Y. Yang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2509.22407" aria-label="EMMA paper">Paper</a>
                 <a href="https://emma-gigaai.github.io/" aria-label="EMMA project">Project</a>
@@ -153,10 +223,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>MimicDreamer: Aligning Human and Robot Demonstrations for Scalable VLA Training</h3>
-            <p class="authors">H. Li*, I. Zhang*, R. Ouyang*, X. Wang*, Z. Zhu, Z. Yang, Z. Zhang, <strong>B. Wang</strong>, C. Ni, W. Qin, X. Chen, Y. Ye, G. Huang, Z. Song, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-09">Sep 2025</time> · Preprint</p>
+            <div class="publication-meta">
+              <time datetime="2025-09">Sep 2025</time>
+              <span>Preprint</span>
+            </div>
+            <div class="publication-body">
+              <h3>MimicDreamer: Aligning Human and Robot Demonstrations for Scalable VLA Training</h3>
+              <p class="authors">H. Li*, I. Zhang*, R. Ouyang*, X. Wang*, Z. Zhu, Z. Yang, Z. Zhang, <strong>B. Wang</strong>, C. Ni, W. Qin, X. Chen, Y. Ye, G. Huang, Z. Song, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2509.22199" aria-label="MimicDreamer paper">Paper</a>
                 <a href="https://mimicdreamer.github.io/" aria-label="MimicDreamer project">Project</a>
@@ -164,10 +237,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling</h3>
-            <p class="authors"><strong>B. Wang*</strong>, X. Meng*, X. Wang*, Z. Zhu*, A. Ye, Y. Wang, Z. Yang, C. Ni, G. Huang, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-07">Jul 2025</time> · Preprint</p>
+            <div class="publication-meta">
+              <time datetime="2025-07">Jul 2025</time>
+              <span>Preprint</span>
+            </div>
+            <div class="publication-body">
+              <h3>EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling</h3>
+              <p class="authors"><strong>B. Wang*</strong>, X. Meng*, X. Wang*, Z. Zhu*, A. Ye, Y. Wang, Z. Yang, C. Ni, G. Huang, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2507.05198" aria-label="EmbodieDreamer paper">Paper</a>
                 <a href="https://embodiedreamer.github.io/" aria-label="EmbodieDreamer project">Project</a>
@@ -176,10 +252,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>WonderFree: Enhancing Novel View Quality and Cross-View Consistency for 3D Scene Exploration</h3>
-            <p class="authors">C. Ni*, J. Li*, H. Li*, H. Liu*, X. Wang, Z. Zhu, G. Zhao, <strong>B. Wang</strong>, C. Li, G. Huang, W. Mei</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-06">Jun 2025</time> · Preprint</p>
+            <div class="publication-meta">
+              <time datetime="2025-06">Jun 2025</time>
+              <span>Preprint</span>
+            </div>
+            <div class="publication-body">
+              <h3>WonderFree: Enhancing Novel View Quality and Cross-View Consistency for 3D Scene Exploration</h3>
+              <p class="authors">C. Ni*, J. Li*, H. Li*, H. Liu*, X. Wang, Z. Zhu, G. Zhao, <strong>B. Wang</strong>, C. Li, G. Huang, W. Mei</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2506.20590" aria-label="WonderFree paper">Paper</a>
                 <a href="https://wonder-free.github.io/" aria-label="WonderFree project">Project</a>
@@ -187,10 +266,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>HumanDreamer-X: Photorealistic Single-Image Human Avatars Reconstruction via Gaussian Restoration</h3>
-            <p class="authors"><strong>B. Wang*</strong>, R. Ouyang*, X. Wang*, Z. Zhu*, G. Zhao, C. Ni, G. Huang, L. Liu, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-04">Apr 2025</time> · Preprint</p>
+            <div class="publication-meta">
+              <time datetime="2025-04">Apr 2025</time>
+              <span>Preprint</span>
+            </div>
+            <div class="publication-body">
+              <h3>HumanDreamer-X: Photorealistic Single-Image Human Avatars Reconstruction via Gaussian Restoration</h3>
+              <p class="authors"><strong>B. Wang*</strong>, R. Ouyang*, X. Wang*, Z. Zhu*, G. Zhao, C. Ni, G. Huang, L. Liu, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2504.03536" aria-label="HumanDreamer-X paper">Paper</a>
                 <a href="https://humandreamer-x.github.io/" aria-label="HumanDreamer-X project">Project</a>
@@ -198,10 +280,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>HumanDreamer: Generating Controllable Human-Motion Videos via Decoupled Generation</h3>
-            <p class="authors"><strong>B. Wang*</strong>, X. Wang*, C. Ni, G. Zhao, Z. Yang, Z. Zhu, M. Zhang, Y. Zhou, X. Chen, G. Huang, L. Liu, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2025-03">Mar 2025</time> · CVPR 2025</p>
+            <div class="publication-meta">
+              <time datetime="2025-03">Mar 2025</time>
+              <span>CVPR 2025</span>
+            </div>
+            <div class="publication-body">
+              <h3>HumanDreamer: Generating Controllable Human-Motion Videos via Decoupled Generation</h3>
+              <p class="authors"><strong>B. Wang*</strong>, X. Wang*, C. Ni, G. Zhao, Z. Yang, Z. Zhu, M. Zhang, Y. Zhou, X. Chen, G. Huang, L. Liu, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2503.24026" aria-label="HumanDreamer paper">Paper</a>
                 <a href="https://humandreamer.github.io" aria-label="HumanDreamer project">Project</a>
@@ -211,10 +296,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>DriveDreamer4D: World Models Are Effective Data Machines for 4D Driving Scene Representation</h3>
-            <p class="authors">G. Zhao*, C. Ni*, X. Wang*, Z. Zhu*, X. Zhang, Y. Wang, G. Huang, X. Chen, <strong>B. Wang</strong>, Y. Zhang, W. Mei, X. Wang</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2024-10">Oct 2024</time> · CVPR 2025</p>
+            <div class="publication-meta">
+              <time datetime="2024-10">Oct 2024</time>
+              <span>CVPR 2025</span>
+            </div>
+            <div class="publication-body">
+              <h3>DriveDreamer4D: World Models Are Effective Data Machines for 4D Driving Scene Representation</h3>
+              <p class="authors">G. Zhao*, C. Ni*, X. Wang*, Z. Zhu*, X. Zhang, Y. Wang, G. Huang, X. Chen, <strong>B. Wang</strong>, Y. Zhang, W. Mei, X. Wang</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2410.13571" aria-label="DriveDreamer4D paper">Paper</a>
                 <a href="https://drivedreamer4d.github.io" aria-label="DriveDreamer4D project">Project</a>
@@ -222,10 +310,13 @@
             </div>
           </li>
           <li class="publication">
-            <h3>WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens</h3>
-            <p class="authors">X. Wang*, Z. Zhu*, G. Huang*, <strong>B. Wang</strong>, X. Chen, J. Lu</p>
-            <div class="publication-details">
-              <p class="publication-meta"><time datetime="2024-01">Jan 2024</time> · Technical Report</p>
+            <div class="publication-meta">
+              <time datetime="2024-01">Jan 2024</time>
+              <span>Technical Report</span>
+            </div>
+            <div class="publication-body">
+              <h3>WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens</h3>
+              <p class="authors">X. Wang*, Z. Zhu*, G. Huang*, <strong>B. Wang</strong>, X. Chen, J. Lu</p>
               <div class="paper-links">
                 <a href="https://arxiv.org/abs/2401.09985" aria-label="WorldDreamer paper">Paper</a>
                 <a href="https://world-dreamer.github.io/" aria-label="WorldDreamer project">Project</a>
@@ -236,19 +327,7 @@
         </ol>
       </section>
 
-      <section class="section" id="news" aria-labelledby="news-title">
-        <div class="section-heading"><h2 id="news-title">News</h2></div>
-        <ul class="news-list">
-          <li><span>Latest</span><p><a href="https://open-gigaai.github.io/Zero2Skill/">Zero2Skill</a> was accepted to AAAI as an oral presentation, and <a href="https://emma-gigaai.github.io/">EMMA</a> was accepted to CoRL 2026.</p></li>
-          <li><time datetime="2026-07">Jul 2026</time><p>Released <a href="https://open-gigaai.github.io/Zero2Skill/">Zero2Skill</a> and the <a href="https://open-gigaai.github.io/giga-world-1/">GigaWorld-1</a> technical report.</p></li>
-          <li><time datetime="2026-06">Jun 2026</time><p><a href="https://chuanshuogushi.github.io/ReconPhys/">ReconPhys</a> and <a href="https://gigaai-research.github.io/VLA-R1/">VLA-R1</a> were accepted to ECCV 2026.</p></li>
-          <li><time datetime="2026-03">Mar 2026</time><p>Released the <a href="https://gigaai-research.github.io/GigaWorld-Policy/">GigaWorld-Policy</a> technical report.</p></li>
-          <li><time datetime="2026-02">Feb 2026</time><p><a href="https://swiftvla.github.io/">SwiftVLA</a> was accepted to CVPR 2026.</p></li>
-          <li><time datetime="2025-11">Nov 2025</time><p>Released technical reports for <a href="https://giga-world-0.github.io/">GigaWorld-0</a> and <a href="https://gigabrain0.github.io/">GigaBrain-0</a>.</p></li>
-        </ul>
-      </section>
-
-      <section class="section" id="education" aria-labelledby="education-title">
+      <section class="wrap section" id="education" aria-labelledby="education-title">
         <div class="section-heading"><h2 id="education-title">Education</h2></div>
         <div class="education-grid">
           <article class="education-item">
@@ -264,7 +343,7 @@
         </div>
       </section>
 
-      <section class="section" id="service" aria-labelledby="service-title">
+      <section class="wrap section" id="service" aria-labelledby="service-title">
         <div class="section-heading"><h2 id="service-title">Academic service</h2></div>
         <p class="service-description">Reviewer for AAAI, ICRA, NeurIPS, ECCV, and IEEE Transactions on Multimedia.</p>
       </section>
